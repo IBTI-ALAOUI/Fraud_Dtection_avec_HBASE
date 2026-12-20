@@ -1,6 +1,7 @@
 # Datasets and large artifacts (too big for GitHub)
 credit_card_fraud.csv
 credit_card_fraud.parquet
+fraudwatch-hbase-data.tar
 model_meta.json
 
 # Java crash logs
