@@ -1,0 +1,21 @@
+# Datasets and large artifacts (too big for GitHub)
+credit_card_fraud.csv
+credit_card_fraud.parquet
+model_meta.json
+
+# Java crash logs
+hs_err_pid*.log
+replay_pid*.log
+
+# Python
+__pycache__/
+*.pyc
+
+# IDE
+.vscode/
+.idea/
+
+# HBase bulk load state
+hbase/bulk_load.log
+hbase/bulk_progress.json
+hbase/tmp*/

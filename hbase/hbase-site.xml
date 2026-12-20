@@ -1,0 +1,25 @@
+<?xml version="1.0"?>
+<?xml-stylesheet type="text/xsl" href="configuration.xsl"?>
+<configuration>
+  <property>
+    <name>hbase.cluster.distributed</name>
+    <value>true</value>
+  </property>
+  <property>
+    <name>hbase.rootdir</name>
+    <value>/hbase-data</value>
+  </property>
+  <property>
+    <name>hbase.zookeeper.quorum</name>
+    <value>localhost:2181</value>
+  </property>
+  <!-- L'image écoute sur 16020 et 16030 : on prend les ports publiés par docker run -->
+  <property>
+    <name>hbase.regionserver.port</name>
+    <value>16201</value>
+  </property>
+  <property>
+    <name>hbase.regionserver.info.port</name>
+    <value>16301</value>
+  </property>
+</configuration>
